@@ -6,6 +6,8 @@ The right-handed [Nordzy](https://gitlab.com/gboehm/Nordzy-cursors) cursor set, 
 
 *Nord on the left, Catppuccin Latte on the right. Both previews use Omarchy’s own renderer.*
 
+**v1.1** adds a fine diagonal accent along the lower edge of the arrow, sharper badges and a visible gap around each spinner segment even when the foreground and accent match. Hotspots and animation timing are unchanged.
+
 ## Install
 
 On an Omarchy system with the `omarchy cursors` command, run
