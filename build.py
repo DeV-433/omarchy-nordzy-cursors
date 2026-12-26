@@ -49,7 +49,7 @@ def arrow(svg):
     # Keep one silhouette and tip across all pointer states.
     path(svg, 'M3 2V16L10 21L12.5 12.5Z', body, edge, 2)
     path(svg, 'M3 2V16L10 21L12.5 12.5Z', body)
-    path(svg, 'M3 16L10.38 19.7L10 21Z', accent)
+    path(svg, 'M3 13.58L8.17 16.16L10.65 10.67L12.5 12.5L10 21L3 16Z', accent)
 
 
 def arc(x, y, radius, start, sweep):
